@@ -1,7 +1,15 @@
 import React from 'react';
 function Hero() {
     return ( 
-        <h1>Hero</h1>
+       <div className="container">
+    <div className="row">
+        <img
+            src="/media/images/homeHero.png"
+            alt="Hero Image"
+            className="mb-5"
+        />
+    </div>
+</div>
      );
 }
 
